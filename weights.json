@@ -1,0 +1,125 @@
+{
+  "revision": "633dd6ac2b04ff59938b93ebdd10d1ae84d52bef",
+  "files": [
+    {
+      "path": "pi_reproduction_20261127/checkpoint/README.md",
+      "bytes": 64,
+      "git_blob": "e1469639d62590d11e58a29a1cb5356d46de16d0"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/assets/libero_lerobot/norm_stats.json",
+      "bytes": 1911,
+      "git_blob": "5becca69415207da7f6690b08e30a32809ad1f57"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/_METADATA",
+      "bytes": 32049,
+      "git_blob": "78d245fc0e07d4507adba39347d20d7ae64fd12a"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/_sharding",
+      "bytes": 24181,
+      "git_blob": "93aaf86b9c38f3f1d7579a51d36518a4d412f676"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/array_metadatas/process_0",
+      "bytes": 12140,
+      "git_blob": "5f76859a81d53a3b299849403ba75d1d7b418ee9"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/d/7c9cfdb36317492cfd14a9da9008d691",
+      "bytes": 42868,
+      "git_blob": "d0d8820b9b4181ab17fbcc9895b5be8d02581bf0"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/manifest.ocdbt",
+      "bytes": 120,
+      "git_blob": "eaae0d20e47e8207d1afc3c83c850cb9a289ede1"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/09045d82220c8f550ae12881e4738adc",
+      "bytes": 1993012285,
+      "sha256": "47a77442072bfcd73a2372682d40139f7076cfeeaecccd42d5612fae96012cf8"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/1fb989589de5c297ed54aa72a5988b3b",
+      "bytes": 42852,
+      "git_blob": "a281910f68e88dae19e74d76fd66c5a55d0ebed0"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/2839d8e915af58c0a806931f2fc699a8",
+      "bytes": 3911082,
+      "sha256": "70070ffdfc1f03c8d444d4d7e571bd2cb66ecd10a00ff50d3765c8bc99af7e65"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/31d8578369c742fd8fc8b034935edd39",
+      "bytes": 1118989626,
+      "sha256": "e2c398cd06b67196bc62a782b0f5fb94344a605eac5fd841b59f2a313f1bc97f"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/45d86b9c4745c035ec4afbb616580845",
+      "bytes": 1193,
+      "git_blob": "50c1e8f38a74cbe5ff5c48f9bd9f620ecbd11c87"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/55f8b2570b49d8fbc211d475c8054fcb",
+      "bytes": 5691,
+      "git_blob": "24c0f8efda8c83bfe284557de47c89cad8698467"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/5ba777bbaa6830dbedfc8340a12e3c9b",
+      "bytes": 217,
+      "git_blob": "b4a4f19b626dd94b59f02e20e84bcb37282ac267"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/6aa024d00be87bf37cdd35b932adff96",
+      "bytes": 2237936551,
+      "sha256": "d5de45d617c886418895762b1e08706bd1c79c401f9ae992d37afa2f8e9b8d5a"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/7cfe680dc141e17772b02c8f29cef7b7",
+      "bytes": 2376864046,
+      "sha256": "15d36679a1f9c06a7e951797d0f313e84a822f3b37d1a6e8e346152f32fc7554"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/9ce2ac823306ed24c82456de0202edd6",
+      "bytes": 4025593,
+      "sha256": "8858065813d33424589978a0613a9bb660d054ffbb6754f15afa900fe6a9b427"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/f935b1d2f58ce1b6281dc0caded7d171",
+      "bytes": 2342278646,
+      "sha256": "5aab57b4cb576e6e84f6364c138791efecbfb85a10710965f7086ebc89bacc7f"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/fabc4e0407b09be20e8fdac8a58a20b9",
+      "bytes": 2238051087,
+      "sha256": "cbd4334be11c2c648161e2384eaed65232461ea73f779984a9c805458bce5854"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/fc89754af928fc43a9062cd45eb05723",
+      "bytes": 2149037326,
+      "sha256": "ca22fcca026b422384fa45bdc6030a1e9f84b8874f26905e2d114ec388968cad"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/d/fe63b39d0366355cebec0d826ff977a7",
+      "bytes": 2160326907,
+      "sha256": "c9f0fac9b1cac62de625917b75b9779b18aec139e7651a3ed251cd10cfa8ca19"
+    },
+    {
+      "path": "pi_reproduction_20261127/checkpoint/params/ocdbt.process_0/manifest.ocdbt",
+      "bytes": 320,
+      "git_blob": "f4efae96e3fa02b3a1906c891f497eedf36bd956"
+    },
+    {
+      "path": "atomic_skill_lora_20261203/checkpoints/step_20000/policy_ema.npz",
+      "bytes": 176978110,
+      "sha256": "0b17d76a2d76b7f23630de421825c8cffc32b40ba5df833645595882d90a257f"
+    },
+    {
+      "path": "atomic_plus_residual_b_20261207/checkpoints/step-005000.npy",
+      "bytes": 251759896,
+      "sha256": "9b1a94a492f2d2d2d110562e4717da5c5cb7636949315a7d17dd2e5e98024c4f"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+.cache/
+.venv/
+experiments/pi_reproduction_20261127/
+experiments/atomic_skill_lora_20261203/
+experiments/atomic_plus_residual_b_20261207/checkpoints/

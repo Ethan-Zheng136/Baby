@@ -1,0 +1,27 @@
+{
+  "bank": "0b17d76a2d76b7f23630de421825c8cffc32b40ba5df833645595882d90a257f",
+  "data": "Plus train original demos 0..39; excluded official starts",
+  "ema_decay": 0.999,
+  "global_batch": 64,
+  "grad_accumulation": 64,
+  "history_stride": 5,
+  "lr": [
+    5e-07,
+    5e-05,
+    5e-06
+  ],
+  "objective": "Atomic action flow matching; 32 dimensions; only M and additive residuals updated",
+  "policy": "frozen shared/20k bank; M outputs 5 specialist weights; explicit native bypass loads 20k bank",
+  "rank": 10,
+  "seed": 42,
+  "sources": {
+    "b_model.py": "f29d42b8027227c6646d36e661e124ace947cda3055bf7b3ada8a75093eab4b1",
+    "plus_windows.py": "ec9d4e7a1624dc64652f50954fb0b8846d7eca7e4cff99240b3a281ba08dfb4f",
+    "train_b.py": "fe3ee224ff1e7d7693691465e58ab8b2520ff17632d3d0b412c4c468c15c50fb"
+  },
+  "steps": 29547,
+  "train": "3fc412dd10d89dabc52ccc26b229226aa22296afdb1ad6bf3227bdf1c9643419",
+  "training_windows": 1890973,
+  "val": "55c42b3b324dbd02e6de90d6a3323c9b3e838ef64ccf53db014cad6994e38a78",
+  "warmup": 500
+}

@@ -1,0 +1,220 @@
+--- a/src/openpi/models/gemmoe.py
++++ b/src/openpi/models/gemmoe.py
+@@ -554,13 +554,24 @@
+         *,
+         kv_cache: KVCache | None = None,
+         deterministic: bool = True,
++        manager_alpha: at.Float[at.Array, "b e"] | None = None,
+     ) -> tuple[Sequence[at.Float[at.Array, "b _t _d"] | None], KVCache]:
+         embedded = jax.tree.map(lambda e: e.astype(self.embed_dtype), embedded)
+         mask = jnp.asarray(mask)[:, None, :, :]
+         if adarms_cond is None:
+             adarms_cond = [None] * len(self.configs)
+ 
+-        if cond is not None:
++        if manager_alpha is not None:
++            action_tokens = embedded[1]
++            if cond is not None or action_tokens is None:
++                raise ValueError("Manager routing requires action tokens and no skill-word conditioning.")
++            if manager_alpha.shape != (action_tokens.shape[0], self.configs[1].num_local_experts):
++                raise ValueError("Manager routing expects one weight per dedicated expert and example.")
++            alpha = manager_alpha.astype(jnp.float32)
++            shared = jnp.maximum(0.0, 1.0 - jnp.sum(alpha, axis=-1, keepdims=True))
++            weights = jnp.concatenate([shared, alpha], axis=-1).astype(self.embed_dtype)
++            combine_weights = jnp.broadcast_to(weights[:, None, :], (*action_tokens.shape[:2], weights.shape[-1]))
++        elif cond is not None:
+             logits = self.router(cond)
+             extra_weights, top_idx = top1_routing(logits)
+             shared_w = 1.0 - jnp.sum(extra_weights, axis=-1, keepdims=True)
+--- a/src/openpi/models/pi0_atomic.py
++++ b/src/openpi/models/pi0_atomic.py
+@@ -284,6 +284,37 @@
+ 
+         return loss, info
+ 
++    def manager_prefix(self, observation: _model.AtomicObservation, augmentation_key=None):
++        """Encode the instruction and all image tokens once, before selecting any expert.
++
++        Returns hidden states [B,P,2048] and a validity mask alongside the
++        processed observation and cache required by the original ACT decoder.
++        """
++        observation = _model.preprocess_observation(
++            augmentation_key, observation, train=augmentation_key is not None,
++            image_keys=list(observation.images.keys()),
++        )
++        first_one_indices = jnp.argmax(observation.token_ar_mask, axis=-1)
++        padding_mask = jnp.arange(observation.token_ar_mask.shape[-1]) >= first_one_indices[..., jnp.newaxis]
++        observation = dataclasses.replace(
++            observation,
++            tokenized_prompt=jnp.where(padding_mask, 0, observation.tokenized_prompt),
++            tokenized_prompt_mask=jnp.logical_not(padding_mask),
++        )
++
++        prefix_tokens, prefix_mask, prefix_ar_mask = self.embed_prefix(observation)
++        prefix_attn_mask = make_attn_mask(prefix_mask, prefix_ar_mask)
++        prefix_positions = jnp.cumsum(prefix_mask, axis=1) - 1
++        (pre_logit, _), kv_cache = self.PaliGemma.llm(
++            [prefix_tokens, None],
++            mask=prefix_attn_mask,
++            positions=prefix_positions,
++            adarms_cond=[None, None],
++            cond=None,
++        )
++
++        return observation, kv_cache, prefix_mask, prefix_positions, pre_logit
++
+     @at.typecheck
+     def prefill(
+         self,
+@@ -317,27 +348,7 @@
+                 - prefix_positions: position id for the prefix.
+                 - to_act: whether to act or to reason.
+         """
+-        observation = _model.preprocess_observation(
+-            None, observation, train=False, image_keys=list(observation.images.keys())
+-        )
+-        first_one_indices = jnp.argmax(observation.token_ar_mask, axis=-1)
+-        padding_mask = jnp.arange(observation.token_ar_mask.shape[-1]) >= first_one_indices[..., jnp.newaxis]
+-        observation = dataclasses.replace(
+-            observation,
+-            tokenized_prompt=jnp.where(padding_mask, 0, observation.tokenized_prompt),
+-            tokenized_prompt_mask=jnp.logical_not(padding_mask),
+-        )
+-
+-        prefix_tokens, prefix_mask, prefix_ar_mask = self.embed_prefix(observation)
+-        prefix_attn_mask = make_attn_mask(prefix_mask, prefix_ar_mask)
+-        prefix_positions = jnp.cumsum(prefix_mask, axis=1) - 1
+-        (pre_logit, _), kv_cache = self.PaliGemma.llm(
+-            [prefix_tokens, None],
+-            mask=prefix_attn_mask,
+-            positions=prefix_positions,
+-            adarms_cond=[None, None],
+-            cond=None,
+-        )
++        observation, kv_cache, prefix_mask, prefix_positions, pre_logit = self.manager_prefix(observation)
+ 
+         eop_indices = prefix_positions[:, -1]
+         eop_pre_logit = jnp.take_along_axis(pre_logit, eop_indices[:, None, None], axis=1)
+@@ -456,6 +467,52 @@
+ 
+         return suffix_txt_tokens
+ 
++    def _act_prefix(self, prefix_cache, prefix_mask, prefix_positions):
++        boa_token = jnp.broadcast_to(_tokenizer.BEGIN_OF_ACTION, (prefix_mask.shape[0], 1))
++        prefix_attn_mask = einops.repeat(prefix_mask, "b p -> b s p", s=1)
++        boa_attn_mask = jnp.concatenate(
++            [prefix_attn_mask, jnp.ones((prefix_attn_mask.shape[0], 1, 1), dtype=jnp.bool_)], axis=-1
++        )
++        boa_positions = prefix_positions[:, [-1]] + 1
++        boa_token_embedding = self.PaliGemma.llm(boa_token, method="embed")
++        _, cache = self.PaliGemma.llm(
++            [boa_token_embedding, None], mask=boa_attn_mask, positions=boa_positions,
++            kv_cache=prefix_cache, adarms_cond=[None, None], cond=None,
++        )
++        return cache, jnp.pad(prefix_mask, ((0, 0), (0, 1)), constant_values=1)
++
++    def _act_velocity(self, observation, x_t, time, cache, mask, cond, manager_alpha):
++        suffix_tokens, suffix_mask, suffix_ar_mask, adarms_cond = self.embed_suffix(observation, x_t, time)
++        suffix_attn_mask = make_attn_mask(suffix_mask, suffix_ar_mask)
++        prefix_attn_mask = einops.repeat(mask, "b p -> b s p", s=suffix_tokens.shape[1])
++        full_attn_mask = jnp.concatenate([prefix_attn_mask, suffix_attn_mask], axis=-1)
++        positions = jnp.sum(mask, axis=-1)[:, None] + jnp.cumsum(suffix_mask, axis=-1) - 1
++        (prefix_out, suffix_out), _ = self.PaliGemma.llm(
++            [None, suffix_tokens], mask=full_attn_mask, positions=positions, kv_cache=cache,
++            adarms_cond=[None, adarms_cond], cond=cond, manager_alpha=manager_alpha,
++        )
++        assert prefix_out is None
++        return self.action_out_proj(suffix_out[:, -self.action_horizon:])
++
++    def manager_flow_gradient(self, observation, prefix_cache, prefix_mask, prefix_positions,
++                              actions, noise_key, time_key, manager_alpha):
++        """Differentiate Atomic's action objective only with respect to the five gates."""
++        if actions.shape != (prefix_mask.shape[0], self.action_horizon, self.action_dim):
++            raise ValueError("Expected the normalized and padded demonstration action chunk")
++        cache, mask = self._act_prefix(prefix_cache, prefix_mask, prefix_positions)
++        noise = jax.random.normal(noise_key, actions.shape)
++        time = jax.random.beta(time_key, 1.5, 1, actions.shape[:-2]) * 0.999 + 0.001
++        t = time[..., None, None]
++        x_t = t * noise + (1 - t) * actions
++        target = noise - actions
++
++        def objective(alpha):
++            velocity = self._act_velocity(observation, x_t, time, cache, mask, None, alpha)
++            error = jnp.square(velocity - target)
++            return jnp.mean(error), jnp.mean(error[..., :7])
++
++        return jax.value_and_grad(objective, has_aux=True)(manager_alpha)
++
+     @at.typecheck
+     def act(
+         self,
+@@ -466,6 +523,7 @@
+         prefix_positions: at.Int[at.Array, "b p"],
+         *,
+         num_steps: int | at.Int[at.Array, ""] = 10,
++        manager_alpha: at.Float[at.Array, "b e"] | None = None,
+     ) -> at.Float[at.Array, "b ah ad"]:
+         """Sample action after `prefill`.
+ 
+@@ -476,53 +534,25 @@
+             prefix_mask: input mask for the img + txt prefix.
+             prefix_positions: position id for the img + txt prefix.
+             num_steps: number of action denoising steps.
++            manager_alpha: optional specialist weights, constant across all action
++                tokens, layers and denoising steps of this replan.
+ 
+         Returns:
+             Denoised actions of shape (b, ah, ad).
+         """
+-        boa_token = jnp.broadcast_to(_tokenizer.BEGIN_OF_ACTION, (prefix_mask.shape[0], 1))
+-        prefix_attn_mask = einops.repeat(prefix_mask, "b p -> b s p", s=1)
+-        boa_attn_mask = jnp.concatenate(
+-            [prefix_attn_mask, jnp.ones((prefix_attn_mask.shape[0], 1, 1), dtype=jnp.bool_)],
+-            axis=-1,
+-        )
+-        boa_positions = prefix_positions[:, [-1]] + 1
+-        boa_token_embedding = self.PaliGemma.llm(boa_token, method="embed")
+-        (boa_pre_logit, _), img_txt_kv_cache = self.PaliGemma.llm(
+-            [boa_token_embedding, None],
+-            mask=boa_attn_mask,
+-            positions=boa_positions,
+-            kv_cache=prefix_cache,
+-            adarms_cond=[None, None],
+-            cond=None,
+-        )
+-        img_txt_mask = jnp.pad(prefix_mask, ((0, 0), (0, 1)), constant_values=1)
++        img_txt_kv_cache, img_txt_mask = self._act_prefix(prefix_cache, prefix_mask, prefix_positions)
+ 
+         dt = -1.0 / num_steps
+         batch_size = observation.state.shape[0]
+         noise = jax.random.normal(rng, (batch_size, self.action_horizon, self.action_dim))
+-        atomic_cond_embed = self.embed_atomic_skill(observation)
++        atomic_cond_embed = self.embed_atomic_skill(observation) if manager_alpha is None else None
+ 
+         def denoise_step(carry):
+             x_t, time = carry
+-            suffix_tokens, suffix_mask, suffix_ar_mask, adarms_cond = self.embed_suffix(
+-                observation, x_t, jnp.broadcast_to(time, batch_size)
+-            )
+-            suffix_attn_mask = make_attn_mask(suffix_mask, suffix_ar_mask)
+-            prefix_attn_mask = einops.repeat(img_txt_mask, "b p -> b s p", s=suffix_tokens.shape[1])
+-            full_attn_mask = jnp.concatenate([prefix_attn_mask, suffix_attn_mask], axis=-1)
+-            positions = jnp.sum(img_txt_mask, axis=-1)[:, None] + jnp.cumsum(suffix_mask, axis=-1) - 1
+-
+-            (prefix_out, suffix_out), _ = self.PaliGemma.llm(
+-                [None, suffix_tokens],
+-                mask=full_attn_mask,
+-                positions=positions,
+-                kv_cache=img_txt_kv_cache,
+-                adarms_cond=[None, adarms_cond],
+-                cond=atomic_cond_embed,
+-            )
+-            assert prefix_out is None
+-            v_t = self.action_out_proj(suffix_out[:, -self.action_horizon:])
++            v_t = self._act_velocity(
++                observation, x_t, jnp.broadcast_to(time, batch_size), img_txt_kv_cache,
++                img_txt_mask, atomic_cond_embed, manager_alpha,
++            )
+ 
+             return x_t + dt * v_t, time + dt
+ 

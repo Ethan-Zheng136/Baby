@@ -1,0 +1,20 @@
+{
+  "sizes": {
+    "libero_spatial": 2402,
+    "libero_object": 2518,
+    "libero_goal": 2591,
+    "libero_10": 2519
+  },
+  "limits": {
+    "libero_spatial": 600,
+    "libero_object": 600,
+    "libero_goal": 600,
+    "libero_10": 700
+  },
+  "plus_commit": "4976dc30028e805ff8094b55501d532c48fec182",
+  "settle_steps": 30,
+  "replan_steps": 5,
+  "reset_index": 0,
+  "trials_per_variant": 1,
+  "seed": 10000
+}

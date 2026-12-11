@@ -1,0 +1,5 @@
+Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms.
+
+Gemma and Model Derivatives are subject to the use restrictions in Section 3.2 of the included Gemma Terms of Use. Those restrictions apply to use and distribution of the Gemma components in this release.
+
+The upstream AtomicVLA-LIBERO checkpoint files are redistributed unmodified. Baby provides separate trained five-skill weights and B-5k residual/manager weights. The patch in the source repository modifies AtomicVLA's gemmoe.py and pi0_atomic.py for externally controlled routing, prefix extraction, and training.
