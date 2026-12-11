@@ -2,11 +2,6 @@
   "revision": "633dd6ac2b04ff59938b93ebdd10d1ae84d52bef",
   "files": [
     {
-      "path": "pi_reproduction_20261127/checkpoint/README.md",
-      "bytes": 64,
-      "git_blob": "e1469639d62590d11e58a29a1cb5356d46de16d0"
-    },
-    {
       "path": "pi_reproduction_20261127/checkpoint/assets/libero_lerobot/norm_stats.json",
       "bytes": 1911,
       "git_blob": "5becca69415207da7f6690b08e30a32809ad1f57"
