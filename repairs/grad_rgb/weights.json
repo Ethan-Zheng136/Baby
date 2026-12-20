@@ -1,0 +1,10 @@
+{
+  "repo": "Ethan-Zheng136/Baby",
+  "subfolder": "repairs/grad_rgb_v1",
+  "revision": "106ae1ab351a7e552eb2c0e4596c911fd2c32155",
+  "files": {
+    "seed17.npz": "36356b873fa2b2363e0c339d4573ecd5b9853bd448dd0bb1e92cc9784c22177d",
+    "seed43.npz": "21566a1d9c78b53273cf2c775e26709fffd2a6222a5e96aa0f2aed10675232b6",
+    "seed71.npz": "d3c50bf1e6d11a7838a4b917fd636305012803b5d3488a160e1800a7c37b92f3"
+  }
+}

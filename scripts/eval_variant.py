@@ -22,13 +22,17 @@ def main():
     plus_eval.ROOT = ROOT / "experiments/atomic_plus_residual_b_20261207/validation_5k"
     ws = plus_eval.websocket_client_policy.WebsocketClientPolicy("127.0.0.1", args.port)
     expected = json.loads((plus_eval.ROOT / "checkpoint.json").read_bytes())["sha256"]
-    if ws.get_server_metadata()["tag"] != expected:
+    metadata = ws.get_server_metadata()
+    if metadata["tag"] != expected:
         raise ValueError("Unexpected model checkpoint")
     suite = plus_eval.benchmark.get_benchmark_dict()[args.suite](0)
     if len(suite.tasks) != config["sizes"][args.suite]:
         raise ValueError("LIBERO-Plus suite differs from the evaluated catalogue")
     case = (args.suite, suite, args.index, None, config["limits"][args.suite])
     row = plus_eval.rollout(case, args.index, "b5000", ws)
+    if "grad_rgb" in metadata:
+        row.update(policy="B-5k + GradRGB", repair_sha256=metadata["grad_rgb"])
+        print("GradRGB", metadata["grad_rgb"])
     if args.output:
         args.output.write_text(json.dumps(row, allow_nan=False) + "\n")
     print(json.dumps({k: row[k] for k in ("suite","variant","name","steps","success","tag")}))

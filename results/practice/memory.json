@@ -1,0 +1,5011 @@
+{
+ "physical_cost": {
+  "acquisition_episodes": 11040,
+  "acquisition_s": 124055.331,
+  "extra_probes": {
+   "base_flips": 0,
+   "complete": 420,
+   "excluded": 0,
+   "expected": 420,
+   "fresh_rollouts": 4140,
+   "initial_mismatches": 0,
+   "repeated_base_comparisons": 240,
+   "seconds": 35266.72600000002
+  },
+  "fit_s": 49.352,
+  "validation_episodes": 3024,
+  "validation_s": 31472.016000000003
+ },
+ "protocol": "a8705470da23d528b8550548387aa365165795613ffae8cf9dfb65d5ee20eb44",
+ "records": [
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_17_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4456.3499999999985,
+     "steps": 51583
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 5.54,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/1",
+    "validation_joint": {
+     "env_steps": 48322,
+     "episodes": 336,
+     "seconds": 3529.1259999999997
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -5.0,
+    "old": -1.6666666666666667,
+    "target": 4.166666666666667
+   },
+   "history": "camera/17/B",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 100,
+      "ok": 97
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 72,
+      "ok": 140
+     }
+    },
+    "cross_task_dev": {
+     "after": 21,
+     "before": 26,
+     "harm": 8,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 3
+    },
+    "eligible_blocks": [
+     5717,
+     5717
+    ],
+    "increment_60": {
+     "after": 12,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 4
+    },
+    "mid_60": {
+     "after": 11,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "secondary_dev": {
+     "after": 17,
+     "before": 19,
+     "harm": 2,
+     "n": 24,
+     "pp": -8.333333333333334,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "target_dev": {
+     "after": 12,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 4
+    },
+    "train_ok": 237,
+    "zero_groups": 12
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.7916666666666666,
+     "60": 0.4166666666666667
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/B1",
+   "tag": "B"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_17_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3809.277999999999,
+     "steps": 42746
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.279,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/1",
+    "validation_joint": {
+     "env_steps": 48322,
+     "episodes": 336,
+     "seconds": 3529.1259999999997
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.0833333333333335,
+    "old": -2.2222222222222223,
+    "target": -2.7777777777777772
+   },
+   "history": "camera/17/C",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 36,
+      "ok": 171
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 20,
+      "ok": 168
+     }
+    },
+    "cross_task_dev": {
+     "after": 22,
+     "before": 26,
+     "harm": 10,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 6
+    },
+    "eligible_blocks": [
+     7664,
+     7664
+    ],
+    "increment_60": {
+     "after": 12,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 3
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 4
+    },
+    "secondary_dev": {
+     "after": 18,
+     "before": 19,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 55,
+     "before": 57,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 12,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 3
+    },
+    "train_ok": 339,
+    "zero_groups": 2
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed30",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.7916666666666666,
+     "60": 0.4166666666666667
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/C1",
+   "tag": "C"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_17_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3809.277999999999,
+     "steps": 42746
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 0.795,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/1",
+    "validation_joint": {
+     "env_steps": 48322,
+     "episodes": 336,
+     "seconds": 3529.1259999999997
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.0833333333333335,
+    "old": -2.2222222222222223,
+    "target": -2.7777777777777772
+   },
+   "history": "camera/17/D",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 36,
+      "ok": 171
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 20,
+      "ok": 168
+     }
+    },
+    "cross_task_dev": {
+     "after": 22,
+     "before": 26,
+     "harm": 10,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 6
+    },
+    "eligible_blocks": [
+     7664,
+     7664
+    ],
+    "increment_60": {
+     "after": 12,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 3
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 4
+    },
+    "secondary_dev": {
+     "after": 18,
+     "before": 19,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 55,
+     "before": 57,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 12,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 3
+    },
+    "train_ok": 339,
+    "zero_groups": 2
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "30>45>60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.7916666666666666,
+     "60": 0.4166666666666667
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/C1",
+   "tag": "D"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_17_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4456.3499999999985,
+     "steps": 51583
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 0.889,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/1",
+    "validation_joint": {
+     "env_steps": 48322,
+     "episodes": 336,
+     "seconds": 3529.1259999999997
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -5.0,
+    "old": -1.6666666666666667,
+    "target": 4.166666666666667
+   },
+   "history": "camera/17/F",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 100,
+      "ok": 97
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 72,
+      "ok": 140
+     }
+    },
+    "cross_task_dev": {
+     "after": 21,
+     "before": 26,
+     "harm": 8,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 3
+    },
+    "eligible_blocks": [
+     5717,
+     5717
+    ],
+    "increment_60": {
+     "after": 12,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 4
+    },
+    "mid_60": {
+     "after": 11,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "secondary_dev": {
+     "after": 17,
+     "before": 19,
+     "harm": 2,
+     "n": 24,
+     "pp": -8.333333333333334,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "target_dev": {
+     "after": 12,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 4
+    },
+    "train_ok": 237,
+    "zero_groups": 12
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "adaptive60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.7916666666666666,
+     "60": 0.4166666666666667
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/B1",
+   "tag": "F"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_17_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4443.781999999998,
+     "steps": 51790
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 0.991,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/2",
+    "validation_joint": {
+     "env_steps": 48589,
+     "episodes": 336,
+     "seconds": 3464.6609999999996
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": -1.1111111111111112,
+    "target": 1.3888888888888882
+   },
+   "history": "camera/17/B",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 112,
+      "ok": 104
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 92,
+      "ok": 139
+     }
+    },
+    "cross_task_dev": {
+     "after": 21,
+     "before": 26,
+     "harm": 8,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 3
+    },
+    "eligible_blocks": [
+     5975,
+     5975
+    ],
+    "increment_60": {
+     "after": 15,
+     "before": 12,
+     "harm": 0,
+     "n": 24,
+     "pp": 12.5,
+     "rescue": 3
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 4
+    },
+    "secondary_dev": {
+     "after": 17,
+     "before": 19,
+     "harm": 4,
+     "n": 24,
+     "pp": -8.333333333333334,
+     "rescue": 2
+    },
+    "standard_old_dev": {
+     "after": 56,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 15,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 20.833333333333332,
+     "rescue": 6
+    },
+    "train_ok": 243,
+    "zero_groups": 7
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "17/B1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 57,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.7083333333333334,
+     "60": 0.5
+    },
+    "transfer": {
+     "after": 21,
+     "before": 26,
+     "harm": 8,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 3
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/B2",
+   "tag": "B"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_17_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3732.308,
+     "steps": 42122
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.13,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/2",
+    "validation_joint": {
+     "env_steps": 48589,
+     "episodes": 336,
+     "seconds": 3464.6609999999996
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": 0.0,
+    "target": -1.388888888888889
+   },
+   "history": "camera/17/C",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 16,
+      "ok": 174
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 24,
+      "ok": 167
+     }
+    },
+    "cross_task_dev": {
+     "after": 22,
+     "before": 26,
+     "harm": 9,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 5
+    },
+    "eligible_blocks": [
+     7611,
+     7611
+    ],
+    "increment_60": {
+     "after": 10,
+     "before": 12,
+     "harm": 2,
+     "n": 24,
+     "pp": -8.333333333333334,
+     "rescue": 0
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 4
+    },
+    "secondary_dev": {
+     "after": 19,
+     "before": 19,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 58,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": 1.6666666666666667,
+     "rescue": 2
+    },
+    "target_dev": {
+     "after": 10,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 2
+    },
+    "train_ok": 341,
+    "zero_groups": 3
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed30",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "17/C1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 55,
+     "before": 57,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.75,
+     "60": 0.5
+    },
+    "transfer": {
+     "after": 22,
+     "before": 26,
+     "harm": 10,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 6
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/C2",
+   "tag": "C"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "D_17_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4002.6369999999997,
+     "steps": 45927
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.303,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/2",
+    "validation_joint": {
+     "env_steps": 48589,
+     "episodes": 336,
+     "seconds": 3464.6609999999996
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": -1.6666666666666667,
+    "target": 1.388888888888889
+   },
+   "history": "camera/17/D",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-45": {
+      "episodes": 184,
+      "nonzero": 88,
+      "ok": 145
+     },
+     "45": {
+      "episodes": 184,
+      "nonzero": 28,
+      "ok": 153
+     }
+    },
+    "cross_task_dev": {
+     "after": 22,
+     "before": 26,
+     "harm": 9,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 5
+    },
+    "eligible_blocks": [
+     6810,
+     6810
+    ],
+    "increment_60": {
+     "after": 12,
+     "before": 12,
+     "harm": 2,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 2
+    },
+    "mid_60": {
+     "after": 10,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 2
+    },
+    "secondary_dev": {
+     "after": 18,
+     "before": 19,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 56,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 12,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 4
+    },
+    "train_ok": 298,
+    "zero_groups": 6
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "30>45>60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "17/C1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 55,
+     "before": 57,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.75,
+     "60": 0.5
+    },
+    "transfer": {
+     "after": 22,
+     "before": 26,
+     "harm": 10,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 6
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/D2",
+   "tag": "D"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "F_17_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4381.186999999998,
+     "steps": 51150
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.391,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/2",
+    "validation_joint": {
+     "env_steps": 48589,
+     "episodes": 336,
+     "seconds": 3464.6609999999996
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": 0.0,
+    "target": 4.166666666666667
+   },
+   "history": "camera/17/F",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-45": {
+      "episodes": 36,
+      "nonzero": 24,
+      "ok": 16
+     },
+     "-60": {
+      "episodes": 148,
+      "nonzero": 104,
+      "ok": 98
+     },
+     "45": {
+      "episodes": 12,
+      "nonzero": 0,
+      "ok": 4
+     },
+     "60": {
+      "episodes": 172,
+      "nonzero": 84,
+      "ok": 134
+     }
+    },
+    "cross_task_dev": {
+     "after": 21,
+     "before": 26,
+     "harm": 9,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 4
+    },
+    "eligible_blocks": [
+     6177,
+     6177
+    ],
+    "increment_60": {
+     "after": 13,
+     "before": 12,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "mid_60": {
+     "after": 11,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "secondary_dev": {
+     "after": 16,
+     "before": 19,
+     "harm": 3,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "target_dev": {
+     "after": 13,
+     "before": 10,
+     "harm": 2,
+     "n": 24,
+     "pp": 12.5,
+     "rescue": 5
+    },
+    "train_ok": 252,
+    "zero_groups": 6
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "adaptive60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "17/B1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 57,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.7083333333333334,
+     "60": 0.5
+    },
+    "transfer": {
+     "after": 21,
+     "before": 26,
+     "harm": 8,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 3
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/F2",
+   "tag": "F"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_17_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4362.486999999998,
+     "steps": 50877
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.133,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/3",
+    "validation_joint": {
+     "env_steps": 48446,
+     "episodes": 336,
+     "seconds": 3463.7889999999998
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -3.3333333333333335,
+    "old": -1.6666666666666667,
+    "target": 4.166666666666667
+   },
+   "history": "camera/17/B",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 96,
+      "ok": 104
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 68,
+      "ok": 152
+     }
+    },
+    "cross_task_dev": {
+     "after": 22,
+     "before": 26,
+     "harm": 7,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 3
+    },
+    "eligible_blocks": [
+     6262,
+     6262
+    ],
+    "increment_60": {
+     "after": 13,
+     "before": 15,
+     "harm": 4,
+     "n": 24,
+     "pp": -8.333333333333334,
+     "rescue": 2
+    },
+    "mid_60": {
+     "after": 10,
+     "before": 9,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "secondary_dev": {
+     "after": 19,
+     "before": 19,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 55,
+     "before": 57,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 13,
+     "before": 9,
+     "harm": 0,
+     "n": 24,
+     "pp": 16.666666666666668,
+     "rescue": 4
+    },
+    "train_ok": 256,
+    "zero_groups": 9
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "17/B2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 56,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.7083333333333334,
+     "60": 0.625
+    },
+    "transfer": {
+     "after": 21,
+     "before": 26,
+     "harm": 8,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 3
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/B3",
+   "tag": "B"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_17_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3781.1019999999985,
+     "steps": 42813
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.323,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/3",
+    "validation_joint": {
+     "env_steps": 48446,
+     "episodes": 336,
+     "seconds": 3463.7889999999998
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -1.6666666666666667,
+    "old": -1.1111111111111112,
+    "target": 0.0
+   },
+   "history": "camera/17/C",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 36,
+      "ok": 167
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 24,
+      "ok": 167
+     }
+    },
+    "cross_task_dev": {
+     "after": 21,
+     "before": 26,
+     "harm": 9,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 4
+    },
+    "eligible_blocks": [
+     7493,
+     7493
+    ],
+    "increment_60": {
+     "after": 11,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "mid_60": {
+     "after": 11,
+     "before": 9,
+     "harm": 1,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 3
+    },
+    "secondary_dev": {
+     "after": 18,
+     "before": 19,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "target_dev": {
+     "after": 11,
+     "before": 9,
+     "harm": 1,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 3
+    },
+    "train_ok": 334,
+    "zero_groups": 2
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed30",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "17/C2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 58,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": 1.6666666666666667,
+     "rescue": 2
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.7916666666666666,
+     "60": 0.4166666666666667
+    },
+    "transfer": {
+     "after": 22,
+     "before": 26,
+     "harm": 9,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 5
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/C3",
+   "tag": "C"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "D_17_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4365.254999999997,
+     "steps": 50923
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.661,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/3",
+    "validation_joint": {
+     "env_steps": 48446,
+     "episodes": 336,
+     "seconds": 3463.7889999999998
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": -1.1111111111111112,
+    "target": 6.944444444444444
+   },
+   "history": "camera/17/D",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 92,
+      "ok": 97
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 60,
+      "ok": 154
+     }
+    },
+    "cross_task_dev": {
+     "after": 22,
+     "before": 26,
+     "harm": 8,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 4
+    },
+    "eligible_blocks": [
+     6088,
+     6088
+    ],
+    "increment_60": {
+     "after": 14,
+     "before": 12,
+     "harm": 1,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 3
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 9,
+     "harm": 2,
+     "n": 24,
+     "pp": 12.5,
+     "rescue": 5
+    },
+    "secondary_dev": {
+     "after": 20,
+     "before": 19,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "standard_old_dev": {
+     "after": 56,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 14,
+     "before": 9,
+     "harm": 1,
+     "n": 24,
+     "pp": 20.833333333333332,
+     "rescue": 6
+    },
+    "train_ok": 251,
+    "zero_groups": 12
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "30>45>60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "17/D2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 56,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.75,
+     "60": 0.5
+    },
+    "transfer": {
+     "after": 22,
+     "before": 26,
+     "harm": 9,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 5
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/D3",
+   "tag": "D"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "F_17_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4326.5740000000005,
+     "steps": 50278
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.441,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/17/3",
+    "validation_joint": {
+     "env_steps": 48446,
+     "episodes": 336,
+     "seconds": 3463.7889999999998
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.0833333333333335,
+    "old": -0.5555555555555556,
+    "target": 5.555555555555556
+   },
+   "history": "camera/17/F",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 8,
+      "nonzero": 4,
+      "ok": 6
+     },
+     "-45": {
+      "episodes": 16,
+      "nonzero": 12,
+      "ok": 4
+     },
+     "-60": {
+      "episodes": 160,
+      "nonzero": 96,
+      "ok": 96
+     },
+     "30": {
+      "episodes": 8,
+      "nonzero": 4,
+      "ok": 6
+     },
+     "45": {
+      "episodes": 4,
+      "nonzero": 4,
+      "ok": 3
+     },
+     "60": {
+      "episodes": 172,
+      "nonzero": 56,
+      "ok": 152
+     }
+    },
+    "cross_task_dev": {
+     "after": 21,
+     "before": 26,
+     "harm": 7,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 2
+    },
+    "eligible_blocks": [
+     6544,
+     6544
+    ],
+    "increment_60": {
+     "after": 12,
+     "before": 13,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "mid_60": {
+     "after": 14,
+     "before": 9,
+     "harm": 0,
+     "n": 24,
+     "pp": 20.833333333333332,
+     "rescue": 5
+    },
+    "secondary_dev": {
+     "after": 18,
+     "before": 19,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "target_dev": {
+     "after": 12,
+     "before": 9,
+     "harm": 1,
+     "n": 24,
+     "pp": 12.5,
+     "rescue": 4
+    },
+    "train_ok": 267,
+    "zero_groups": 6
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "adaptive60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "17/F2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 57,
+     "before": 57,
+     "harm": 1,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.6666666666666666,
+     "60": 0.5416666666666666
+    },
+    "transfer": {
+     "after": 21,
+     "before": 26,
+     "harm": 9,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 4
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 17,
+   "shared_student": "17/F3",
+   "tag": "F"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_43_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4388.222999999997,
+     "steps": 51451
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 4.998,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/1",
+    "validation_joint": {
+     "env_steps": 50215,
+     "episodes": 336,
+     "seconds": 3567.5059999999994
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -5.0,
+    "old": -1.6666666666666667,
+    "target": 4.166666666666667
+   },
+   "history": "camera/43/B",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 80,
+      "ok": 95
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 88,
+      "ok": 147
+     }
+    },
+    "cross_task_dev": {
+     "after": 19,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 2
+    },
+    "eligible_blocks": [
+     5872,
+     5872
+    ],
+    "increment_60": {
+     "after": 12,
+     "before": 11,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 11,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "secondary_dev": {
+     "after": 16,
+     "before": 16,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 56,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 12,
+     "before": 11,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "train_ok": 242,
+    "zero_groups": 14
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.6666666666666666,
+     "60": 0.4583333333333333
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/B1",
+   "tag": "B"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_43_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3773.552,
+     "steps": 42894
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 0.925,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/1",
+    "validation_joint": {
+     "env_steps": 50215,
+     "episodes": 336,
+     "seconds": 3567.5059999999994
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.0833333333333335,
+    "old": -2.2222222222222223,
+    "target": -2.7777777777777772
+   },
+   "history": "camera/43/C",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 24,
+      "ok": 169
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 12,
+      "ok": 168
+     }
+    },
+    "cross_task_dev": {
+     "after": 23,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -1.25,
+     "rescue": 6
+    },
+    "eligible_blocks": [
+     7621,
+     7621
+    ],
+    "increment_60": {
+     "after": 10,
+     "before": 11,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "mid_60": {
+     "after": 10,
+     "before": 11,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "secondary_dev": {
+     "after": 18,
+     "before": 16,
+     "harm": 1,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 3
+    },
+    "standard_old_dev": {
+     "after": 56,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 10,
+     "before": 11,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "train_ok": 337,
+    "zero_groups": 4
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed30",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.6666666666666666,
+     "60": 0.4583333333333333
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/C1",
+   "tag": "C"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_43_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3773.552,
+     "steps": 42894
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 0.691,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/1",
+    "validation_joint": {
+     "env_steps": 50215,
+     "episodes": 336,
+     "seconds": 3567.5059999999994
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.0833333333333335,
+    "old": -2.2222222222222223,
+    "target": -2.7777777777777772
+   },
+   "history": "camera/43/D",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 24,
+      "ok": 169
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 12,
+      "ok": 168
+     }
+    },
+    "cross_task_dev": {
+     "after": 23,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -1.25,
+     "rescue": 6
+    },
+    "eligible_blocks": [
+     7621,
+     7621
+    ],
+    "increment_60": {
+     "after": 10,
+     "before": 11,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "mid_60": {
+     "after": 10,
+     "before": 11,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "secondary_dev": {
+     "after": 18,
+     "before": 16,
+     "harm": 1,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 3
+    },
+    "standard_old_dev": {
+     "after": 56,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 10,
+     "before": 11,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "train_ok": 337,
+    "zero_groups": 4
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "30>45>60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.6666666666666666,
+     "60": 0.4583333333333333
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/C1",
+   "tag": "D"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_43_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4388.222999999997,
+     "steps": 51451
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 0.75,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/1",
+    "validation_joint": {
+     "env_steps": 50215,
+     "episodes": 336,
+     "seconds": 3567.5059999999994
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -5.0,
+    "old": -1.6666666666666667,
+    "target": 4.166666666666667
+   },
+   "history": "camera/43/F",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 80,
+      "ok": 95
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 88,
+      "ok": 147
+     }
+    },
+    "cross_task_dev": {
+     "after": 19,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 2
+    },
+    "eligible_blocks": [
+     5872,
+     5872
+    ],
+    "increment_60": {
+     "after": 12,
+     "before": 11,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 11,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "secondary_dev": {
+     "after": 16,
+     "before": 16,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 56,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 12,
+     "before": 11,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "train_ok": 242,
+    "zero_groups": 14
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "adaptive60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.6666666666666666,
+     "60": 0.4583333333333333
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/B1",
+   "tag": "F"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_43_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4400.128000000002,
+     "steps": 51567
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.028,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/2",
+    "validation_joint": {
+     "env_steps": 49832,
+     "episodes": 336,
+     "seconds": 3541.6080000000006
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": -1.1111111111111112,
+    "target": 1.3888888888888882
+   },
+   "history": "camera/43/B",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 112,
+      "ok": 96
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 84,
+      "ok": 147
+     }
+    },
+    "cross_task_dev": {
+     "after": 22,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -2.5,
+     "rescue": 5
+    },
+    "eligible_blocks": [
+     5928,
+     5928
+    ],
+    "increment_60": {
+     "after": 9,
+     "before": 12,
+     "harm": 3,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 0
+    },
+    "mid_60": {
+     "after": 11,
+     "before": 11,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "secondary_dev": {
+     "after": 18,
+     "before": 18,
+     "harm": 2,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 2
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 1
+    },
+    "target_dev": {
+     "after": 9,
+     "before": 11,
+     "harm": 3,
+     "n": 24,
+     "pp": -8.333333333333334,
+     "rescue": 1
+    },
+    "train_ok": 243,
+    "zero_groups": 9
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "43/B1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 56,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.6666666666666666,
+     "60": 0.5
+    },
+    "transfer": {
+     "after": 19,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 2
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/B2",
+   "tag": "B"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_43_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3716.5460000000007,
+     "steps": 42029
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.054,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/2",
+    "validation_joint": {
+     "env_steps": 49832,
+     "episodes": 336,
+     "seconds": 3541.6080000000006
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": 0.0,
+    "target": -1.388888888888889
+   },
+   "history": "camera/43/C",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 20,
+      "ok": 174
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 12,
+      "ok": 172
+     }
+    },
+    "cross_task_dev": {
+     "after": 24,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": 0.0,
+     "rescue": 7
+    },
+    "eligible_blocks": [
+     7772,
+     7772
+    ],
+    "increment_60": {
+     "after": 11,
+     "before": 10,
+     "harm": 0,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 1
+    },
+    "mid_60": {
+     "after": 10,
+     "before": 11,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "secondary_dev": {
+     "after": 20,
+     "before": 18,
+     "harm": 1,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 3
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 11,
+     "before": 11,
+     "harm": 2,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 2
+    },
+    "train_ok": 346,
+    "zero_groups": 2
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed30",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "43/C1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 56,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.75,
+     "60": 0.4166666666666667
+    },
+    "transfer": {
+     "after": 23,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -1.25,
+     "rescue": 6
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/C2",
+   "tag": "C"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "D_43_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4020.6310000000008,
+     "steps": 46313
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.286,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/2",
+    "validation_joint": {
+     "env_steps": 49832,
+     "episodes": 336,
+     "seconds": 3541.6080000000006
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": -1.6666666666666667,
+    "target": 1.388888888888889
+   },
+   "history": "camera/43/D",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-45": {
+      "episodes": 184,
+      "nonzero": 52,
+      "ok": 156
+     },
+     "45": {
+      "episodes": 184,
+      "nonzero": 40,
+      "ok": 151
+     }
+    },
+    "cross_task_dev": {
+     "after": 25,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": 1.25,
+     "rescue": 8
+    },
+    "eligible_blocks": [
+     7212,
+     7212
+    ],
+    "increment_60": {
+     "after": 11,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 11,
+     "harm": 0,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 1
+    },
+    "secondary_dev": {
+     "after": 19,
+     "before": 18,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 1
+    },
+    "target_dev": {
+     "after": 11,
+     "before": 11,
+     "harm": 0,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "train_ok": 307,
+    "zero_groups": 5
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "30>45>60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "43/C1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 56,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.75,
+     "60": 0.4166666666666667
+    },
+    "transfer": {
+     "after": 23,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -1.25,
+     "rescue": 6
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/D2",
+   "tag": "D"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "F_43_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4290.335999999999,
+     "steps": 49908
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.011,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/2",
+    "validation_joint": {
+     "env_steps": 49832,
+     "episodes": 336,
+     "seconds": 3541.6080000000006
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": 0.0,
+    "target": 4.166666666666667
+   },
+   "history": "camera/43/F",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-45": {
+      "episodes": 48,
+      "nonzero": 12,
+      "ok": 36
+     },
+     "-60": {
+      "episodes": 136,
+      "nonzero": 76,
+      "ok": 93
+     },
+     "45": {
+      "episodes": 8,
+      "nonzero": 4,
+      "ok": 1
+     },
+     "60": {
+      "episodes": 176,
+      "nonzero": 80,
+      "ok": 146
+     }
+    },
+    "cross_task_dev": {
+     "after": 23,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -1.25,
+     "rescue": 6
+    },
+    "eligible_blocks": [
+     6801,
+     6801
+    ],
+    "increment_60": {
+     "after": 11,
+     "before": 12,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "mid_60": {
+     "after": 11,
+     "before": 11,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "secondary_dev": {
+     "after": 18,
+     "before": 18,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 58,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "target_dev": {
+     "after": 11,
+     "before": 11,
+     "harm": 0,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "train_ok": 276,
+    "zero_groups": 5
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "adaptive60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "43/B1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 56,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -3.3333333333333335,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.6666666666666666,
+     "60": 0.5
+    },
+    "transfer": {
+     "after": 19,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -6.25,
+     "rescue": 2
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/F2",
+   "tag": "F"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_43_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4357.019999999999,
+     "steps": 50922
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.156,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/3",
+    "validation_joint": {
+     "env_steps": 49815,
+     "episodes": 336,
+     "seconds": 3539.2560000000003
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -3.3333333333333335,
+    "old": -1.6666666666666667,
+    "target": 4.166666666666667
+   },
+   "history": "camera/43/B",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 80,
+      "ok": 101
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 88,
+      "ok": 146
+     }
+    },
+    "cross_task_dev": {
+     "after": 18,
+     "before": 24,
+     "harm": 10,
+     "n": 80,
+     "pp": -7.5,
+     "rescue": 4
+    },
+    "eligible_blocks": [
+     5952,
+     5952
+    ],
+    "increment_60": {
+     "after": 10,
+     "before": 9,
+     "harm": 2,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 3
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 10,
+     "harm": 0,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 2
+    },
+    "secondary_dev": {
+     "after": 17,
+     "before": 17,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 1
+    },
+    "target_dev": {
+     "after": 10,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "train_ok": 247,
+    "zero_groups": 12
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "43/B2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 57,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 1
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.75,
+     "60": 0.375
+    },
+    "transfer": {
+     "after": 22,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -2.5,
+     "rescue": 5
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/B3",
+   "tag": "B"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_43_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3743.5229999999992,
+     "steps": 42528
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.096,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/3",
+    "validation_joint": {
+     "env_steps": 49815,
+     "episodes": 336,
+     "seconds": 3539.2560000000003
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -1.6666666666666667,
+    "old": -1.1111111111111112,
+    "target": 0.0
+   },
+   "history": "camera/43/C",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 48,
+      "ok": 170
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 36,
+      "ok": 164
+     }
+    },
+    "cross_task_dev": {
+     "after": 23,
+     "before": 24,
+     "harm": 9,
+     "n": 80,
+     "pp": -1.25,
+     "rescue": 8
+    },
+    "eligible_blocks": [
+     7440,
+     7440
+    ],
+    "increment_60": {
+     "after": 10,
+     "before": 11,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "mid_60": {
+     "after": 11,
+     "before": 10,
+     "harm": 0,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 1
+    },
+    "secondary_dev": {
+     "after": 20,
+     "before": 17,
+     "harm": 0,
+     "n": 24,
+     "pp": 12.5,
+     "rescue": 3
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 10,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "train_ok": 334,
+    "zero_groups": 2
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed30",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "43/C2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 57,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.8333333333333334,
+     "60": 0.4583333333333333
+    },
+    "transfer": {
+     "after": 24,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": 0.0,
+     "rescue": 7
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/C3",
+   "tag": "C"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "D_43_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4352.848999999999,
+     "steps": 51012
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.868,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/3",
+    "validation_joint": {
+     "env_steps": 49815,
+     "episodes": 336,
+     "seconds": 3539.2560000000003
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": -1.1111111111111112,
+    "target": 6.944444444444444
+   },
+   "history": "camera/43/D",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 92,
+      "ok": 108
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 56,
+      "ok": 151
+     }
+    },
+    "cross_task_dev": {
+     "after": 21,
+     "before": 24,
+     "harm": 9,
+     "n": 80,
+     "pp": -3.75,
+     "rescue": 6
+    },
+    "eligible_blocks": [
+     6400,
+     6400
+    ],
+    "increment_60": {
+     "after": 10,
+     "before": 11,
+     "harm": 3,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 2
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 10,
+     "harm": 1,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 3
+    },
+    "secondary_dev": {
+     "after": 17,
+     "before": 17,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 1
+    },
+    "target_dev": {
+     "after": 10,
+     "before": 10,
+     "harm": 3,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 3
+    },
+    "train_ok": 259,
+    "zero_groups": 11
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "30>45>60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "43/D2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 57,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 1
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.7916666666666666,
+     "60": 0.4583333333333333
+    },
+    "transfer": {
+     "after": 25,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": 1.25,
+     "rescue": 8
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/D3",
+   "tag": "D"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "F_43_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4320.432999999998,
+     "steps": 50436
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.047,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/43/3",
+    "validation_joint": {
+     "env_steps": 49815,
+     "episodes": 336,
+     "seconds": 3539.2560000000003
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.0833333333333335,
+    "old": -0.5555555555555556,
+    "target": 5.555555555555556
+   },
+   "history": "camera/43/F",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 8,
+      "nonzero": 8,
+      "ok": 3
+     },
+     "-45": {
+      "episodes": 8,
+      "nonzero": 4,
+      "ok": 6
+     },
+     "-60": {
+      "episodes": 168,
+      "nonzero": 84,
+      "ok": 107
+     },
+     "30": {
+      "episodes": 4,
+      "nonzero": 4,
+      "ok": 1
+     },
+     "45": {
+      "episodes": 4,
+      "nonzero": 4,
+      "ok": 3
+     },
+     "60": {
+      "episodes": 176,
+      "nonzero": 76,
+      "ok": 145
+     }
+    },
+    "cross_task_dev": {
+     "after": 26,
+     "before": 24,
+     "harm": 8,
+     "n": 80,
+     "pp": 2.5,
+     "rescue": 10
+    },
+    "eligible_blocks": [
+     6505,
+     6505
+    ],
+    "increment_60": {
+     "after": 10,
+     "before": 11,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "mid_60": {
+     "after": 13,
+     "before": 10,
+     "harm": 0,
+     "n": 24,
+     "pp": 12.5,
+     "rescue": 3
+    },
+    "secondary_dev": {
+     "after": 19,
+     "before": 17,
+     "harm": 0,
+     "n": 24,
+     "pp": 8.333333333333334,
+     "rescue": 2
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 58,
+     "harm": 2,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 1
+    },
+    "target_dev": {
+     "after": 10,
+     "before": 10,
+     "harm": 0,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "train_ok": 265,
+    "zero_groups": 4
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "adaptive60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "43/F2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 58,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.75,
+     "60": 0.4583333333333333
+    },
+    "transfer": {
+     "after": 23,
+     "before": 24,
+     "harm": 7,
+     "n": 80,
+     "pp": -1.25,
+     "rescue": 6
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 43,
+   "shared_student": "43/F3",
+   "tag": "F"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_71_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4321.152999999998,
+     "steps": 50536
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.769,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/1",
+    "validation_joint": {
+     "env_steps": 48551,
+     "episodes": 336,
+     "seconds": 3458.4360000000006
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -5.0,
+    "old": -1.6666666666666667,
+    "target": 4.166666666666667
+   },
+   "history": "camera/71/B",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 104,
+      "ok": 100
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 48,
+      "ok": 154
+     }
+    },
+    "cross_task_dev": {
+     "after": 22,
+     "before": 24,
+     "harm": 4,
+     "n": 80,
+     "pp": -2.5,
+     "rescue": 2
+    },
+    "eligible_blocks": [
+     6126,
+     6126
+    ],
+    "increment_60": {
+     "after": 14,
+     "before": 14,
+     "harm": 2,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 2
+    },
+    "mid_60": {
+     "after": 13,
+     "before": 14,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "secondary_dev": {
+     "after": 15,
+     "before": 19,
+     "harm": 4,
+     "n": 24,
+     "pp": -16.666666666666668,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 14,
+     "before": 14,
+     "harm": 2,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 2
+    },
+    "train_ok": 254,
+    "zero_groups": 11
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.7916666666666666,
+     "60": 0.5833333333333334
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/B1",
+   "tag": "B"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_71_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3719.2310000000007,
+     "steps": 42154
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 0.861,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/1",
+    "validation_joint": {
+     "env_steps": 48551,
+     "episodes": 336,
+     "seconds": 3458.4360000000006
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.0833333333333335,
+    "old": -2.2222222222222223,
+    "target": -2.7777777777777772
+   },
+   "history": "camera/71/C",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 32,
+      "ok": 172
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 20,
+      "ok": 173
+     }
+    },
+    "cross_task_dev": {
+     "after": 24,
+     "before": 24,
+     "harm": 4,
+     "n": 80,
+     "pp": 0.0,
+     "rescue": 4
+    },
+    "eligible_blocks": [
+     7759,
+     7759
+    ],
+    "increment_60": {
+     "after": 11,
+     "before": 14,
+     "harm": 3,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 0
+    },
+    "mid_60": {
+     "after": 11,
+     "before": 14,
+     "harm": 3,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 0
+    },
+    "secondary_dev": {
+     "after": 16,
+     "before": 19,
+     "harm": 3,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 11,
+     "before": 14,
+     "harm": 3,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 0
+    },
+    "train_ok": 345,
+    "zero_groups": 1
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed30",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.7916666666666666,
+     "60": 0.5833333333333334
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/C1",
+   "tag": "C"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_71_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3719.2310000000007,
+     "steps": 42154
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 0.654,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/1",
+    "validation_joint": {
+     "env_steps": 48551,
+     "episodes": 336,
+     "seconds": 3458.4360000000006
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.0833333333333335,
+    "old": -2.2222222222222223,
+    "target": -2.7777777777777772
+   },
+   "history": "camera/71/D",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 32,
+      "ok": 172
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 20,
+      "ok": 173
+     }
+    },
+    "cross_task_dev": {
+     "after": 24,
+     "before": 24,
+     "harm": 4,
+     "n": 80,
+     "pp": 0.0,
+     "rescue": 4
+    },
+    "eligible_blocks": [
+     7759,
+     7759
+    ],
+    "increment_60": {
+     "after": 11,
+     "before": 14,
+     "harm": 3,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 0
+    },
+    "mid_60": {
+     "after": 11,
+     "before": 14,
+     "harm": 3,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 0
+    },
+    "secondary_dev": {
+     "after": 16,
+     "before": 19,
+     "harm": 3,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 11,
+     "before": 14,
+     "harm": 3,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 0
+    },
+    "train_ok": 345,
+    "zero_groups": 1
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "30>45>60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.7916666666666666,
+     "60": 0.5833333333333334
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/C1",
+   "tag": "D"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_71_1",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4321.152999999998,
+     "steps": 50536
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 0.723,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/1",
+    "validation_joint": {
+     "env_steps": 48551,
+     "episodes": 336,
+     "seconds": 3458.4360000000006
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -5.0,
+    "old": -1.6666666666666667,
+    "target": 4.166666666666667
+   },
+   "history": "camera/71/F",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 104,
+      "ok": 100
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 48,
+      "ok": 154
+     }
+    },
+    "cross_task_dev": {
+     "after": 22,
+     "before": 24,
+     "harm": 4,
+     "n": 80,
+     "pp": -2.5,
+     "rescue": 2
+    },
+    "eligible_blocks": [
+     6126,
+     6126
+    ],
+    "increment_60": {
+     "after": 14,
+     "before": 14,
+     "harm": 2,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 2
+    },
+    "mid_60": {
+     "after": 13,
+     "before": 14,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "secondary_dev": {
+     "after": 15,
+     "before": 19,
+     "harm": 4,
+     "n": 24,
+     "pp": -16.666666666666668,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 14,
+     "before": 14,
+     "harm": 2,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 2
+    },
+    "train_ok": 254,
+    "zero_groups": 11
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "adaptive60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "B5k",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": null,
+    "source": "common frozen reference, retrospectively measured",
+    "success_rates": {
+     "45": 0.7916666666666666,
+     "60": 0.5833333333333334
+    },
+    "transfer": null
+   },
+   "round": 1,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/B1",
+   "tag": "F"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_71_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4314.708000000002,
+     "steps": 50328
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.554,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/2",
+    "validation_joint": {
+     "env_steps": 48181,
+     "episodes": 336,
+     "seconds": 3443.65
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": -1.1111111111111112,
+    "target": 1.3888888888888882
+   },
+   "history": "camera/71/B",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 96,
+      "ok": 97
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 84,
+      "ok": 149
+     }
+    },
+    "cross_task_dev": {
+     "after": 24,
+     "before": 24,
+     "harm": 3,
+     "n": 80,
+     "pp": 0.0,
+     "rescue": 3
+    },
+    "eligible_blocks": [
+     5790,
+     5790
+    ],
+    "increment_60": {
+     "after": 13,
+     "before": 14,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 15,
+     "harm": 3,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 0
+    },
+    "secondary_dev": {
+     "after": 18,
+     "before": 17,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "standard_old_dev": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 13,
+     "before": 15,
+     "harm": 3,
+     "n": 24,
+     "pp": -8.333333333333334,
+     "rescue": 1
+    },
+    "train_ok": 246,
+    "zero_groups": 11
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "71/B1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 57,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.625,
+     "60": 0.5833333333333334
+    },
+    "transfer": {
+     "after": 22,
+     "before": 24,
+     "harm": 4,
+     "n": 80,
+     "pp": -2.5,
+     "rescue": 2
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/B2",
+   "tag": "B"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_71_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3731.3329999999987,
+     "steps": 42216
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.234,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/2",
+    "validation_joint": {
+     "env_steps": 48181,
+     "episodes": 336,
+     "seconds": 3443.65
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": 0.0,
+    "target": -1.388888888888889
+   },
+   "history": "camera/71/C",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 32,
+      "ok": 169
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 20,
+      "ok": 167
+     }
+    },
+    "cross_task_dev": {
+     "after": 21,
+     "before": 24,
+     "harm": 6,
+     "n": 80,
+     "pp": -3.75,
+     "rescue": 3
+    },
+    "eligible_blocks": [
+     7452,
+     7452
+    ],
+    "increment_60": {
+     "after": 14,
+     "before": 11,
+     "harm": 0,
+     "n": 24,
+     "pp": 12.5,
+     "rescue": 3
+    },
+    "mid_60": {
+     "after": 11,
+     "before": 15,
+     "harm": 4,
+     "n": 24,
+     "pp": -16.666666666666668,
+     "rescue": 0
+    },
+    "secondary_dev": {
+     "after": 18,
+     "before": 17,
+     "harm": 1,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 2
+    },
+    "standard_old_dev": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 14,
+     "before": 15,
+     "harm": 3,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 2
+    },
+    "train_ok": 336,
+    "zero_groups": 4
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed30",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "71/C1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.6666666666666666,
+     "60": 0.4583333333333333
+    },
+    "transfer": {
+     "after": 24,
+     "before": 24,
+     "harm": 4,
+     "n": 80,
+     "pp": 0.0,
+     "rescue": 4
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/C2",
+   "tag": "C"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "D_71_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3941.4330000000004,
+     "steps": 45051
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.009,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/2",
+    "validation_joint": {
+     "env_steps": 48181,
+     "episodes": 336,
+     "seconds": 3443.65
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": -1.6666666666666667,
+    "target": 1.388888888888889
+   },
+   "history": "camera/71/D",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-45": {
+      "episodes": 184,
+      "nonzero": 64,
+      "ok": 155
+     },
+     "45": {
+      "episodes": 184,
+      "nonzero": 24,
+      "ok": 152
+     }
+    },
+    "cross_task_dev": {
+     "after": 20,
+     "before": 24,
+     "harm": 9,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 5
+    },
+    "eligible_blocks": [
+     6960,
+     6960
+    ],
+    "increment_60": {
+     "after": 14,
+     "before": 11,
+     "harm": 0,
+     "n": 24,
+     "pp": 12.5,
+     "rescue": 3
+    },
+    "mid_60": {
+     "after": 13,
+     "before": 15,
+     "harm": 3,
+     "n": 24,
+     "pp": -8.333333333333334,
+     "rescue": 1
+    },
+    "secondary_dev": {
+     "after": 17,
+     "before": 17,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 14,
+     "before": 15,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "train_ok": 307,
+    "zero_groups": 7
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "30>45>60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "71/C1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.6666666666666666,
+     "60": 0.4583333333333333
+    },
+    "transfer": {
+     "after": 24,
+     "before": 24,
+     "harm": 4,
+     "n": 80,
+     "pp": 0.0,
+     "rescue": 4
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/D2",
+   "tag": "D"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "F_71_2",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4247.987999999999,
+     "steps": 49385
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.317,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/2",
+    "validation_joint": {
+     "env_steps": 48181,
+     "episodes": 336,
+     "seconds": 3443.65
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": 0.0,
+    "target": 4.166666666666667
+   },
+   "history": "camera/71/F",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-45": {
+      "episodes": 36,
+      "nonzero": 28,
+      "ok": 19
+     },
+     "-60": {
+      "episodes": 148,
+      "nonzero": 84,
+      "ok": 93
+     },
+     "45": {
+      "episodes": 8,
+      "nonzero": 4,
+      "ok": 7
+     },
+     "60": {
+      "episodes": 176,
+      "nonzero": 76,
+      "ok": 145
+     }
+    },
+    "cross_task_dev": {
+     "after": 23,
+     "before": 24,
+     "harm": 6,
+     "n": 80,
+     "pp": -1.25,
+     "rescue": 5
+    },
+    "eligible_blocks": [
+     6253,
+     6253
+    ],
+    "increment_60": {
+     "after": 15,
+     "before": 14,
+     "harm": 2,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 3
+    },
+    "mid_60": {
+     "after": 13,
+     "before": 15,
+     "harm": 2,
+     "n": 24,
+     "pp": -8.333333333333334,
+     "rescue": 0
+    },
+    "secondary_dev": {
+     "after": 17,
+     "before": 17,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 15,
+     "before": 15,
+     "harm": 1,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 1
+    },
+    "train_ok": 264,
+    "zero_groups": 6
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "adaptive60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "71/B1",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 57,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.625,
+     "60": 0.5833333333333334
+    },
+    "transfer": {
+     "after": 22,
+     "before": 24,
+     "harm": 4,
+     "n": 80,
+     "pp": -2.5,
+     "rescue": 2
+    }
+   },
+   "round": 2,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/F2",
+   "tag": "F"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "B_71_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4340.570000000001,
+     "steps": 50783
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.089,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/3",
+    "validation_joint": {
+     "env_steps": 48505,
+     "episodes": 336,
+     "seconds": 3463.9840000000004
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -3.3333333333333335,
+    "old": -1.6666666666666667,
+    "target": 4.166666666666667
+   },
+   "history": "camera/71/B",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 100,
+      "ok": 101
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 72,
+      "ok": 155
+     }
+    },
+    "cross_task_dev": {
+     "after": 26,
+     "before": 24,
+     "harm": 2,
+     "n": 80,
+     "pp": 2.5,
+     "rescue": 4
+    },
+    "eligible_blocks": [
+     6245,
+     6245
+    ],
+    "increment_60": {
+     "after": 12,
+     "before": 13,
+     "harm": 2,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 1
+    },
+    "mid_60": {
+     "after": 14,
+     "before": 13,
+     "harm": 0,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 1
+    },
+    "secondary_dev": {
+     "after": 19,
+     "before": 18,
+     "harm": 0,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 1
+    },
+    "standard_old_dev": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 12,
+     "before": 13,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "train_ok": 256,
+    "zero_groups": 8
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "71/B2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.75,
+     "60": 0.5416666666666666
+    },
+    "transfer": {
+     "after": 24,
+     "before": 24,
+     "harm": 3,
+     "n": 80,
+     "pp": 0.0,
+     "rescue": 3
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/B3",
+   "tag": "B"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "C_71_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 3793.1139999999987,
+     "steps": 43004
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 0.949,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/3",
+    "validation_joint": {
+     "env_steps": 48505,
+     "episodes": 336,
+     "seconds": 3463.9840000000004
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -1.6666666666666667,
+    "old": -1.1111111111111112,
+    "target": 0.0
+   },
+   "history": "camera/71/C",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 184,
+      "nonzero": 48,
+      "ok": 167
+     },
+     "30": {
+      "episodes": 184,
+      "nonzero": 28,
+      "ok": 168
+     }
+    },
+    "cross_task_dev": {
+     "after": 26,
+     "before": 24,
+     "harm": 3,
+     "n": 80,
+     "pp": 2.5,
+     "rescue": 5
+    },
+    "eligible_blocks": [
+     7575,
+     7575
+    ],
+    "increment_60": {
+     "after": 11,
+     "before": 14,
+     "harm": 4,
+     "n": 24,
+     "pp": -12.5,
+     "rescue": 1
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 13,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "secondary_dev": {
+     "after": 17,
+     "before": 18,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 57,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 11,
+     "before": 13,
+     "harm": 2,
+     "n": 24,
+     "pp": -8.333333333333334,
+     "rescue": 0
+    },
+    "train_ok": 335,
+    "zero_groups": 1
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "fixed30",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "71/C2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.75,
+     "60": 0.5833333333333334
+    },
+    "transfer": {
+     "after": 21,
+     "before": 24,
+     "harm": 6,
+     "n": 80,
+     "pp": -3.75,
+     "rescue": 3
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/C3",
+   "tag": "C"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "D_71_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4332.983,
+     "steps": 50500
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 0.999,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/3",
+    "validation_joint": {
+     "env_steps": 48505,
+     "episodes": 336,
+     "seconds": 3463.9840000000004
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.9166666666666665,
+    "old": -1.1111111111111112,
+    "target": 6.944444444444444
+   },
+   "history": "camera/71/D",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-60": {
+      "episodes": 184,
+      "nonzero": 104,
+      "ok": 106
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 72,
+      "ok": 152
+     }
+    },
+    "cross_task_dev": {
+     "after": 24,
+     "before": 24,
+     "harm": 5,
+     "n": 80,
+     "pp": 0.0,
+     "rescue": 5
+    },
+    "eligible_blocks": [
+     6261,
+     6261
+    ],
+    "increment_60": {
+     "after": 13,
+     "before": 14,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "mid_60": {
+     "after": 9,
+     "before": 13,
+     "harm": 4,
+     "n": 24,
+     "pp": -16.666666666666668,
+     "rescue": 0
+    },
+    "secondary_dev": {
+     "after": 16,
+     "before": 18,
+     "harm": 2,
+     "n": 24,
+     "pp": -8.333333333333334,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 13,
+     "before": 13,
+     "harm": 0,
+     "n": 24,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "train_ok": 258,
+    "zero_groups": 8
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "30>45>60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "71/D2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 57,
+     "before": 58,
+     "harm": 1,
+     "n": 60,
+     "pp": -1.6666666666666667,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.7083333333333334,
+     "60": 0.5833333333333334
+    },
+    "transfer": {
+     "after": 20,
+     "before": 24,
+     "harm": 9,
+     "n": 80,
+     "pp": -5.0,
+     "rescue": 5
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/D3",
+   "tag": "D"
+  },
+  {
+   "action_taken": "completed original plan",
+   "costs": {
+    "acquisition_group": "F_71_3",
+    "collect": {
+     "episodes": 368,
+     "seconds": 4288.616999999999,
+     "steps": 49914
+    },
+    "cross_candidate": 80,
+    "fit_seconds": 1.408,
+    "old_candidate": 60,
+    "scope": "candidate episodes omit shared B5k. Probe costs are on completion only. Report physical totals separately.",
+    "validation_candidate": 72,
+    "validation_group": "BCDF/71/3",
+    "validation_joint": {
+     "env_steps": 48505,
+     "episodes": 336,
+     "seconds": 3463.9840000000004
+    },
+    "validation_shared_frozen": 48
+   },
+   "decision": "shadow_rollback",
+   "deployed": false,
+   "gate_pp": {
+    "cross_task": -2.0833333333333335,
+    "old": -0.5555555555555556,
+    "target": 5.555555555555556
+   },
+   "history": "camera/71/F",
+   "observed": {
+    "actual_updates": 256,
+    "angles": {
+     "-30": {
+      "episodes": 4,
+      "nonzero": 4,
+      "ok": 3
+     },
+     "-45": {
+      "episodes": 28,
+      "nonzero": 12,
+      "ok": 18
+     },
+     "-60": {
+      "episodes": 152,
+      "nonzero": 80,
+      "ok": 98
+     },
+     "60": {
+      "episodes": 184,
+      "nonzero": 60,
+      "ok": 152
+     }
+    },
+    "cross_task_dev": {
+     "after": 22,
+     "before": 24,
+     "harm": 6,
+     "n": 80,
+     "pp": -2.5,
+     "rescue": 4
+    },
+    "eligible_blocks": [
+     6614,
+     6614
+    ],
+    "increment_60": {
+     "after": 14,
+     "before": 15,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "mid_60": {
+     "after": 12,
+     "before": 13,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "secondary_dev": {
+     "after": 17,
+     "before": 18,
+     "harm": 1,
+     "n": 24,
+     "pp": -4.166666666666667,
+     "rescue": 0
+    },
+    "standard_old_dev": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "target_dev": {
+     "after": 14,
+     "before": 13,
+     "harm": 0,
+     "n": 24,
+     "pp": 4.166666666666667,
+     "rescue": 1
+    },
+    "train_ok": 271,
+    "zero_groups": 6
+   },
+   "plan": {
+    "b": {
+     "attempts": 368,
+     "batch": 64,
+     "updates_max": 256
+    },
+    "d": "adaptive60",
+    "r": 0,
+    "s": "success-only FM with environment reward",
+    "u": "action_out rank8"
+   },
+   "pre_student": "71/F2",
+   "predicted_before_trial": null,
+   "preprobe": {
+    "old": {
+     "after": 58,
+     "before": 58,
+     "harm": 0,
+     "n": 60,
+     "pp": 0.0,
+     "rescue": 0
+    },
+    "source": "previous monitor, matched noise",
+    "success_rates": {
+     "45": 0.7083333333333334,
+     "60": 0.625
+    },
+    "transfer": {
+     "after": 23,
+     "before": 24,
+     "harm": 6,
+     "n": 80,
+     "pp": -1.25,
+     "rescue": 5
+    }
+   },
+   "round": 3,
+   "schema": "practice-memory/1.0",
+   "seed": 71,
+   "shared_student": "71/F3",
+   "tag": "F"
+  }
+ ],
+ "schema": "practice-memory/1.0"
+}
